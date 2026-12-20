@@ -29,6 +29,9 @@ jeszcze płatnego certyfikatu wydawcy. Kliknij „Więcej informacji”, a potem
 - **Udostępnianie ekranu w rozmowie**, do 4K i 60 klatek na sekundę: cały ekran
   albo jedno okno. Obraz koduje karta graficzna, a jakość sama dopasowuje się
   do łącza.
+- **Sterowanie komputerem znajomego** (jak w AnyDesku): za zgodą osoby, która
+  udostępnia ekran, możesz używać jej myszy i klawiatury. Pasek u góry ekranu
+  i skrót Ctrl+Alt+Backspace pozwalają przerwać to w każdej chwili.
 - Wygląd w stylu komunikatora: pasek z rozmowami i znajomymi, lista rozmów,
   panel z mikrofonem i słuchawkami. Wygodny także na dużym monitorze i na pół
   ekranu, z regulowanym rozmiarem interfejsu.
@@ -65,7 +68,8 @@ read receipts, disappearing messages) with a gentle sound and a popup in the
 corner of the screen when Tachyon is in the background; end-to-end encrypted
 voice calls with echo and noise suppression and no server in the middle;
 screen sharing in calls up to 4K at 60 fps, encoded by the graphics card and
-adapted to the connection;
+adapted to the connection; remote control of a friend's shared screen with
+their consent (a bar on top and Ctrl+Alt+Backspace stop it any time);
 choosing files before downloading; sender approval, flagged
 risky file types and a Microsoft Defender check; on-the-fly compression.
 
