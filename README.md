@@ -24,11 +24,12 @@ jeszcze płatnego certyfikatu wydawcy. Kliknij „Więcej informacji”, a potem
 - **Czat ze znajomymi**, szyfrowany end-to-end: wiadomości głosowe, zdjęcia, reakcje, potwierdzenia
   przeczytania, znikające wiadomości. Gdy Tachyon jest w tle, o nowej wiadomości
   mówi delikatny dźwięk i okienko w prawym dolnym rogu ekranu.
-- **Rozmowy głosowe**, szyfrowane end-to-end i bez serwera po drodze: redukcja
-  echa i szumów, dzwonek i odbieranie z okienka, gdy Tachyon jest w zasobniku.
+- **Rozmowy głosowe**, szyfrowane end-to-end: redukcja echa i szumów, dzwonek
+  i odbieranie z okienka, gdy Tachyon jest w zasobniku. W rozmowie widać, czy
+  połączenie jest bezpośrednie, czy idzie przez serwer pośredniczący.
 - **Udostępnianie ekranu w rozmowie**, do 4K i 60 klatek na sekundę, z dźwiękiem
-  z komputera: cały ekran albo jedno okno. Obraz koduje karta graficzna, a jakość sama dopasowuje się
-  do łącza.
+  z komputera: cały ekran albo jedno okno. Obraz koduje karta graficzna, a gdy
+  łącze nie nadąża, Tachyon zmniejsza rozdzielczość, żeby ruch pozostał płynny.
 - **Sterowanie komputerem znajomego** (jak w AnyDesku): za zgodą osoby, która
   udostępnia ekran, możesz używać jej myszy i klawiatury. Pasek u góry ekranu
   i skrót Ctrl+Alt+Backspace pozwalają przerwać to w każdej chwili.
@@ -66,9 +67,11 @@ inside QUIC/TLS 1.3); friends you can send to without a code, with live
 availability; an end-to-end encrypted chat with friends (voice messages, pictures, reactions,
 read receipts, disappearing messages) with a gentle sound and a popup in the
 corner of the screen when Tachyon is in the background; end-to-end encrypted
-voice calls with echo and noise suppression and no server in the middle;
-screen sharing in calls up to 4K at 60 fps with the computer's sound, encoded by the graphics card and
-adapted to the connection; remote control of a friend's shared screen with
+voice calls with echo and noise suppression, showing whether they run directly
+or through a relay;
+screen sharing in calls up to 4K at 60 fps with the computer's sound, encoded
+by the graphics card, lowering the resolution when the connection can't keep up
+so motion stays smooth; remote control of a friend's shared screen with
 their consent (a bar on top and Ctrl+Alt+Backspace stop it any time);
 choosing files before downloading; sender approval, flagged
 risky file types and a Microsoft Defender check; on-the-fly compression.
