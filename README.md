@@ -26,8 +26,12 @@ jeszcze płatnego certyfikatu wydawcy. Kliknij „Więcej informacji”, a potem
   mówi delikatny dźwięk i okienko w prawym dolnym rogu ekranu.
 - **Rozmowy głosowe**, szyfrowane end-to-end i bez serwera po drodze: redukcja
   echa i szumów, dzwonek i odbieranie z okienka, gdy Tachyon jest w zasobniku.
+- **Udostępnianie ekranu w rozmowie**, do 4K i 60 klatek na sekundę: cały ekran
+  albo jedno okno. Obraz koduje karta graficzna, a jakość sama dopasowuje się
+  do łącza.
 - Wygląd w stylu komunikatora: pasek z rozmowami i znajomymi, lista rozmów,
-  panel z mikrofonem i słuchawkami.
+  panel z mikrofonem i słuchawkami. Wygodny także na dużym monitorze i na pół
+  ekranu, z regulowanym rozmiarem interfejsu.
 - Przed pobraniem widzisz listę plików i odznaczasz to, czego nie chcesz.
 - Nadawca zatwierdza urządzenie, które wpisało kod, programy i skrypty są
   oznaczone, a odebrane pliki sprawdza Microsoft Defender.
@@ -60,6 +64,8 @@ availability; an end-to-end encrypted chat with friends (pictures, reactions,
 read receipts, disappearing messages) with a gentle sound and a popup in the
 corner of the screen when Tachyon is in the background; end-to-end encrypted
 voice calls with echo and noise suppression and no server in the middle;
+screen sharing in calls up to 4K at 60 fps, encoded by the graphics card and
+adapted to the connection;
 choosing files before downloading; sender approval, flagged
 risky file types and a Microsoft Defender check; on-the-fly compression.
 
