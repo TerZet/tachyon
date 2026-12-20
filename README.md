@@ -21,6 +21,9 @@ jeszcze płatnego certyfikatu wydawcy. Kliknij „Więcej informacji”, a potem
   SPAKE2, AES-256-GCM, wewnątrz QUIC/TLS 1.3.
 - **Znajomi**: raz parujecie komputery, potem wysyłacie sobie pliki bez kodu.
   Widać, kto jest dostępny.
+- **Czat ze znajomymi**, szyfrowany end-to-end: zdjęcia, reakcje, potwierdzenia
+  przeczytania, znikające wiadomości. Gdy Tachyon jest w tle, o nowej wiadomości
+  mówi delikatny dźwięk i okienko w prawym dolnym rogu ekranu.
 - Przed pobraniem widzisz listę plików i odznaczasz to, czego nie chcesz.
 - Nadawca zatwierdza urządzenie, które wpisało kod, programy i skrypty są
   oznaczone, a odebrane pliki sprawdza Microsoft Defender.
@@ -49,7 +52,9 @@ paid publisher certificate yet).
 Highlights: direct transfers at your connection's full speed with resume;
 post-quantum end-to-end encryption (ML-KEM-1024 + X25519, SPAKE2, AES-256-GCM
 inside QUIC/TLS 1.3); friends you can send to without a code, with live
-availability; choosing files before downloading; sender approval, flagged
+availability; an end-to-end encrypted chat with friends (pictures, reactions,
+read receipts, disappearing messages) with a gentle sound and a popup in the
+corner of the screen when Tachyon is in the background; choosing files before downloading; sender approval, flagged
 risky file types and a Microsoft Defender check; on-the-fly compression.
 
 This repository only hosts releases (installers and update files). Every
