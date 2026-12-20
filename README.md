@@ -21,13 +21,13 @@ jeszcze płatnego certyfikatu wydawcy. Kliknij „Więcej informacji”, a potem
   SPAKE2, AES-256-GCM, wewnątrz QUIC/TLS 1.3.
 - **Znajomi**: raz parujecie komputery, potem wysyłacie sobie pliki bez kodu.
   Widać, kto jest dostępny.
-- **Czat ze znajomymi**, szyfrowany end-to-end: zdjęcia, reakcje, potwierdzenia
+- **Czat ze znajomymi**, szyfrowany end-to-end: wiadomości głosowe, zdjęcia, reakcje, potwierdzenia
   przeczytania, znikające wiadomości. Gdy Tachyon jest w tle, o nowej wiadomości
   mówi delikatny dźwięk i okienko w prawym dolnym rogu ekranu.
 - **Rozmowy głosowe**, szyfrowane end-to-end i bez serwera po drodze: redukcja
   echa i szumów, dzwonek i odbieranie z okienka, gdy Tachyon jest w zasobniku.
-- **Udostępnianie ekranu w rozmowie**, do 4K i 60 klatek na sekundę: cały ekran
-  albo jedno okno. Obraz koduje karta graficzna, a jakość sama dopasowuje się
+- **Udostępnianie ekranu w rozmowie**, do 4K i 60 klatek na sekundę, z dźwiękiem
+  z komputera: cały ekran albo jedno okno. Obraz koduje karta graficzna, a jakość sama dopasowuje się
   do łącza.
 - **Sterowanie komputerem znajomego** (jak w AnyDesku): za zgodą osoby, która
   udostępnia ekran, możesz używać jej myszy i klawiatury. Pasek u góry ekranu
@@ -63,11 +63,11 @@ paid publisher certificate yet).
 Highlights: direct transfers at your connection's full speed with resume;
 post-quantum end-to-end encryption (ML-KEM-1024 + X25519, SPAKE2, AES-256-GCM
 inside QUIC/TLS 1.3); friends you can send to without a code, with live
-availability; an end-to-end encrypted chat with friends (pictures, reactions,
+availability; an end-to-end encrypted chat with friends (voice messages, pictures, reactions,
 read receipts, disappearing messages) with a gentle sound and a popup in the
 corner of the screen when Tachyon is in the background; end-to-end encrypted
 voice calls with echo and noise suppression and no server in the middle;
-screen sharing in calls up to 4K at 60 fps, encoded by the graphics card and
+screen sharing in calls up to 4K at 60 fps with the computer's sound, encoded by the graphics card and
 adapted to the connection; remote control of a friend's shared screen with
 their consent (a bar on top and Ctrl+Alt+Backspace stop it any time);
 choosing files before downloading; sender approval, flagged
