@@ -24,8 +24,9 @@ jeszcze płatnego certyfikatu wydawcy. Kliknij „Więcej informacji”, a potem
 - **Czat ze znajomymi**, szyfrowany end-to-end: wiadomości głosowe, zdjęcia, reakcje, potwierdzenia
   przeczytania, znikające wiadomości. Gdy Tachyon jest w tle, o nowej wiadomości
   mówi delikatny dźwięk i okienko w prawym dolnym rogu ekranu.
-- **Rozmowy głosowe**, szyfrowane end-to-end: redukcja echa i szumów, dzwonek
-  i odbieranie z okienka, gdy Tachyon jest w zasobniku. W rozmowie widać, czy
+- **Rozmowy głosowe i kamera**, szyfrowane end-to-end: redukcja echa i szumów,
+  obraz z kamery w jakości do 1080p, dzwonek i odbieranie z okienka, gdy
+  Tachyon jest w zasobniku. W rozmowie widać, czy
   połączenie jest bezpośrednie, czy idzie przez serwer pośredniczący.
 - **Udostępnianie ekranu w rozmowie**, do 4K i 60 klatek na sekundę, z dźwiękiem
   z komputera: cały ekran albo jedno okno. Obraz koduje karta graficzna, a gdy
@@ -67,8 +68,8 @@ inside QUIC/TLS 1.3); friends you can send to without a code, with live
 availability; an end-to-end encrypted chat with friends (voice messages, pictures, reactions,
 read receipts, disappearing messages) with a gentle sound and a popup in the
 corner of the screen when Tachyon is in the background; end-to-end encrypted
-voice calls with echo and noise suppression, showing whether they run directly
-or through a relay;
+voice calls with echo and noise suppression and your camera (up to 1080p),
+showing whether they run directly or through a relay;
 screen sharing in calls up to 4K at 60 fps with the computer's sound, encoded
 by the graphics card, lowering the resolution when the connection can't keep up
 so motion stays smooth; remote control of a friend's shared screen with
