@@ -18,7 +18,14 @@ jeszcze płatnego certyfikatu wydawcy. Kliknij „Więcej informacji”, a potem
 - Wysyła pliki i całe foldery **bezpośrednio** między komputerami, z pełną
   prędkością łącza. Przerwany odbiór wznawia się od miejsca przerwania.
 - **Szyfrowanie end-to-end odporne na komputery kwantowe**: ML-KEM-1024 + X25519,
-  SPAKE2, AES-256-GCM, wewnątrz QUIC/TLS 1.3.
+  SPAKE2, AES-256-GCM, wewnątrz QUIC/TLS 1.3. Klucze zmieniają się przy każdym
+  połączeniu i w trakcie długich połączeń, więc wykradziony klucz szybko
+  przestaje działać.
+- **Ochrona prywatności**: numery bezpieczeństwa do porównania ze znajomym
+  (wiesz, że nikt się nie podszywa), opcjonalne hasło do historii i blokada
+  aplikacji przez Windows Hello, tryb ukrywający Twój adres IP przed znajomymi.
+  Odebrane zdjęcia są przekodowywane w bezpiecznym kodzie, a z wysyłanych
+  znika lokalizacja GPS i inne metadane.
 - **Znajomi**: raz parujecie komputery, potem wysyłacie sobie pliki bez kodu.
   Widać, kto jest dostępny, jego status (Dostępny, Zaraz wracam, Nie
   przeszkadzać) z własnym opisem i zdjęcie profilowe. Strona Znajomi pokazuje,
@@ -73,10 +80,14 @@ paid publisher certificate yet).
 
 Highlights: direct transfers at your connection's full speed with resume;
 post-quantum end-to-end encryption (ML-KEM-1024 + X25519, SPAKE2, AES-256-GCM
-inside QUIC/TLS 1.3); friends you can send to without a code (a friends home that shows who is active and who is in a call), with live
+inside QUIC/TLS 1.3, with keys that move on every session and during long
+links); safety numbers to check a friend's device, an optional history
+password and an app lock with Windows Hello, a mode that hides your IP address
+from friends, received pictures re-encoded in memory-safe code and location
+data removed from pictures you send; friends you can send to without a code (a friends home that shows who is active and who is in a call), with live
 availability, a status with your own words and a profile picture; an end-to-end encrypted chat with friends (voice messages, pictures, reactions,
 read receipts, disappearing messages) and group chats of up to 16 people
-and group voice calls of up to 8 (members need not be paired with each other: messages travel through other members, signed with Ed25519 + post-quantum ML-DSA-65), with no server in between with a gentle sound and a popup in the
+and group voice calls of up to 8 (members need not be paired with each other: messages travel through other members, signed with Ed25519 + post-quantum ML-DSA-65), with no server in between, with a gentle sound and a popup in the
 corner of the screen when Tachyon is in the background; end-to-end encrypted
 voice calls with echo and noise suppression (also AI noise suppression, RNNoise, on your computer), your camera (up to 1080p),
 shortcuts and push to talk that work in games,
