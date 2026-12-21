@@ -62,7 +62,9 @@ jeszcze płatnego certyfikatu wydawcy. Kliknij „Więcej informacji”, a potem
 - Przed pobraniem widzisz listę plików i odznaczasz to, czego nie chcesz.
 - Nadawca zatwierdza urządzenie, które wpisało kod, programy i skrypty są
   oznaczone, a odebrane pliki sprawdza Microsoft Defender.
-- Kompresja w locie przyspiesza dokumenty, logi i bazy danych.
+- Kompresja w locie przyspiesza dokumenty, logi, bazy danych i nieskompresowane
+  pliki gier; przy wolnym łączu kompresuje mocniej. Identyczne pliki w folderze
+  idą tylko raz. Przed wysłaniem Tachyon mówi, ile zaoszczędzi i ile to potrwa.
 
 ## Ważne
 
@@ -104,7 +106,9 @@ by the graphics card, lowering the resolution when the connection can't keep up
 so motion stays smooth; remote control of a friend's shared screen with
 their consent (a bar on top and Ctrl+Alt+Backspace stop it any time);
 choosing files before downloading; sender approval, flagged
-risky file types and a Microsoft Defender check; on-the-fly compression.
+risky file types and a Microsoft Defender check; on-the-fly compression
+(stronger when the connection is slow), identical files sent only once, and a
+look before sending that says what it will save and how long it will take.
 
 This repository only hosts releases (installers and update files). Every
 installer is signed for the built-in updater, and each release lists its
