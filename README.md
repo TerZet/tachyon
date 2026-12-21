@@ -27,8 +27,10 @@ jeszcze płatnego certyfikatu wydawcy. Kliknij „Więcej informacji”, a potem
   przeczytania, znikające wiadomości. Gdy Tachyon jest w tle, o nowej wiadomości
   mówi delikatny dźwięk i okienko w prawym dolnym rogu ekranu.
 - **Grupy**: czat w kilka osób (do 16) i rozmowy głosowe (do 8) bez serwera, z odpowiedziami, zdjęciami,
-  wiadomościami głosowymi i reakcjami. Każda wiadomość idzie prosto do każdego
-  członka szyfrowanym połączeniem.
+  wiadomościami głosowymi, reakcjami, edycją i usuwaniem oraz plikami do całej grupy.
+  Członkowie nie muszą być znajomymi między sobą: wiadomość idzie przez innych
+  członków, podpisana podwójnym podpisem (Ed25519 + post-kwantowy ML-DSA-65),
+  więc nikt po drodze jej nie zmieni ani nie podrobi.
 - **Rozmowy głosowe i kamera**, szyfrowane end-to-end: redukcja echa i szumów,
   obraz z kamery w jakości do 1080p, dzwonek i odbieranie z okienka, gdy
   Tachyon jest w zasobniku. Skróty do wyciszania i mówienie z wciśniętym
@@ -73,7 +75,7 @@ post-quantum end-to-end encryption (ML-KEM-1024 + X25519, SPAKE2, AES-256-GCM
 inside QUIC/TLS 1.3); friends you can send to without a code (a friends home that shows who is active and who is in a call), with live
 availability, a status with your own words and a profile picture; an end-to-end encrypted chat with friends (voice messages, pictures, reactions,
 read receipts, disappearing messages) and group chats of up to 16 people
-and group voice calls of up to 8, with no server in between with a gentle sound and a popup in the
+and group voice calls of up to 8 (members need not be paired with each other: messages travel through other members, signed with Ed25519 + post-quantum ML-DSA-65), with no server in between with a gentle sound and a popup in the
 corner of the screen when Tachyon is in the background; end-to-end encrypted
 voice calls with echo and noise suppression, your camera (up to 1080p),
 shortcuts and push to talk that work in games,
