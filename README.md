@@ -32,6 +32,7 @@ jeszcze płatnego certyfikatu wydawcy. Kliknij „Więcej informacji”, a potem
   członków, podpisana podwójnym podpisem (Ed25519 + post-kwantowy ML-DSA-65),
   więc nikt po drodze jej nie zmieni ani nie podrobi.
 - **Rozmowy głosowe i kamera**, szyfrowane end-to-end: redukcja echa i szumów,
+  także redukcja szumów AI (RNNoise na Twoim komputerze: wentylator, klimatyzacja, klawiatura),
   obraz z kamery w jakości do 1080p, dzwonek i odbieranie z okienka, gdy
   Tachyon jest w zasobniku. Skróty do wyciszania i mówienie z wciśniętym
   klawiszem działają w całym Windows, także w grze. W rozmowie widać, czy
@@ -77,7 +78,7 @@ availability, a status with your own words and a profile picture; an end-to-end 
 read receipts, disappearing messages) and group chats of up to 16 people
 and group voice calls of up to 8 (members need not be paired with each other: messages travel through other members, signed with Ed25519 + post-quantum ML-DSA-65), with no server in between with a gentle sound and a popup in the
 corner of the screen when Tachyon is in the background; end-to-end encrypted
-voice calls with echo and noise suppression, your camera (up to 1080p),
+voice calls with echo and noise suppression (also AI noise suppression, RNNoise, on your computer), your camera (up to 1080p),
 shortcuts and push to talk that work in games,
 showing whether they run directly or through a relay;
 screen sharing in calls up to 4K at 60 fps with the computer's sound, encoded
