@@ -25,11 +25,17 @@ jeszcze płatnego certyfikatu wydawcy. Kliknij „Więcej informacji”, a potem
   (wiesz, że nikt się nie podszywa), opcjonalne hasło do historii i blokada
   aplikacji przez Windows Hello, tryb ukrywający Twój adres IP przed znajomymi.
   Odebrane zdjęcia są przekodowywane w bezpiecznym kodzie, a z wysyłanych
-  znika lokalizacja GPS i inne metadane.
+  znika lokalizacja GPS i inne metadane. Gdy ktoś skopiuje Twoje klucze,
+  Tachyon to wykryje i zablokuje znajomość, aż sparujecie się ponownie.
+- **Sprawdzony atakami**: Tachyon był atakowany w zamkniętym laboratorium
+  (podsłuch, podmiana i powtarzanie pakietów, złośliwy serwer) i przejrzany
+  przez niezależnych recenzentów; wszystko, co znaleźli, jest poprawione.
 - **Znajomi**: raz parujecie komputery, potem wysyłacie sobie pliki bez kodu.
   Widać, kto jest dostępny, jego status (Dostępny, Zaraz wracam, Nie
   przeszkadzać) z własnym opisem i zdjęcie profilowe. Strona Znajomi pokazuje,
   kto jest teraz aktywny i kto rozmawia, a obok grupy i ostatnie transfery.
+  Status na żywo jak w Discordzie: w co ktoś gra i jak długo, czego słucha,
+  a gdy zniknie, czy wyłączył komputer, czy go uśpił.
 - **Czat ze znajomymi**, szyfrowany end-to-end: wiadomości głosowe, zdjęcia, reakcje, potwierdzenia
   przeczytania, znikające wiadomości. Gdy Tachyon jest w tle, o nowej wiadomości
   mówi delikatny dźwięk i okienko w prawym dolnym rogu ekranu.
@@ -84,8 +90,9 @@ inside QUIC/TLS 1.3, with keys that move on every session and during long
 links); safety numbers to check a friend's device, an optional history
 password and an app lock with Windows Hello, a mode that hides your IP address
 from friends, received pictures re-encoded in memory-safe code and location
-data removed from pictures you send; friends you can send to without a code (a friends home that shows who is active and who is in a call), with live
-availability, a status with your own words and a profile picture; an end-to-end encrypted chat with friends (voice messages, pictures, reactions,
+data removed from pictures you send; tested by attacks in a closed lab and
+by independent reviewers, with every finding fixed; friends you can send to without a code (a friends home that shows who is active and who is in a call), with live
+availability, a status with your own words, the game they play or the music they listen to, and a profile picture; an end-to-end encrypted chat with friends (voice messages, pictures, reactions,
 read receipts, disappearing messages) and group chats of up to 16 people
 and group voice calls of up to 8 (members need not be paired with each other: messages travel through other members, signed with Ed25519 + post-quantum ML-DSA-65), with no server in between, with a gentle sound and a popup in the
 corner of the screen when Tachyon is in the background; end-to-end encrypted
