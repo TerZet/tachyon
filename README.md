@@ -48,6 +48,11 @@ jeszcze płatnego certyfikatu wydawcy. Kliknij „Więcej informacji”, a potem
   Członkowie nie muszą być znajomymi między sobą: wiadomość idzie przez innych
   członków, podpisana podwójnym podpisem (Ed25519 + post-kwantowy ML-DSA-65),
   więc nikt po drodze jej nie zmieni ani nie podrobi.
+- **Serwery z kanałami** (do 100 osób): kanały otwarte i prywatne, role,
+  moderatorzy, zaproszenia kodem lub QR, wzmianki i reakcje. Serwer stoi na Twoim
+  komputerze albo na innym, zawsze włączonym, i niczego nie potrafi przeczytać:
+  przechowuje same szyfrogramy, a kluczy nie ma. Prywatnego kanału nie przeczyta
+  nawet właściciel serwera, jeśli nie jest do niego dodany.
 - **Rozmowy głosowe i kamera**, szyfrowane end-to-end: redukcja echa i szumów,
   także redukcja szumów AI (RNNoise na Twoim komputerze: wentylator, klimatyzacja, klawiatura),
   obraz z kamery w jakości do 1080p, dzwonek i odbieranie z okienka, gdy
@@ -101,7 +106,9 @@ data removed from pictures you send; tested by attacks in a closed lab and
 by independent reviewers, with every finding fixed; friends you can send to without a code (a friends home that shows who is active and who is in a call), with live
 availability, a status with your own words, the game they play or the music they listen to, and a profile picture; an end-to-end encrypted chat with friends (voice messages, pictures, reactions,
 read receipts, disappearing messages) and group chats of up to 16 people
-and group voice calls of up to 8 (members need not be paired with each other: messages travel through other members, signed with Ed25519 + post-quantum ML-DSA-65), with no server in between, with a gentle sound and a popup in the
+and group voice calls of up to 8 (members need not be paired with each other: messages travel through other members, signed with Ed25519 + post-quantum ML-DSA-65), with no server in between; servers with open and private channels for up to 100
+people, run on your own computer or on one that is always on, which stores only
+ciphertext and holds no keys; with a gentle sound and a popup in the
 corner of the screen when Tachyon is in the background; end-to-end encrypted
 voice calls with echo and noise suppression (also AI noise suppression, RNNoise, on your computer), your camera (up to 1080p),
 shortcuts and push to talk that work in games;
