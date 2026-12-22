@@ -17,15 +17,17 @@ jeszcze płatnego certyfikatu wydawcy. Kliknij „Więcej informacji”, a potem
 
 - Wysyła pliki i całe foldery z komputera na komputer, bez limitu rozmiaru.
   Przerwany odbiór wznawia się od miejsca przerwania.
-- **Ukrywa Twój adres IP**: wszystko idzie przez serwer pośredniczący, który nie
-  odczyta treści, więc ani znajomy, ani obcy nie zobaczy Twojego adresu.
+- **Ukrywa Twój adres IP**: domyślnie wszystko idzie przez serwer pośredniczący,
+  który nie odczyta treści, więc ani znajomy, ani obcy nie zobaczy Twojego
+  adresu. Osobom, którym ufasz, możesz pozwolić na szybsze połączenie
+  bezpośrednie, a w tej samej sieci komputery łączą się prosto ze sobą.
 - **Szyfrowanie end-to-end odporne na komputery kwantowe**: ML-KEM-1024 + X25519,
   SPAKE2, AES-256-GCM, wewnątrz QUIC/TLS 1.3. Klucze zmieniają się przy każdym
   połączeniu i w trakcie długich połączeń, więc wykradziony klucz szybko
   przestaje działać.
 - **Ochrona prywatności**: numery bezpieczeństwa do porównania ze znajomym
   (wiesz, że nikt się nie podszywa), opcjonalne hasło do historii i blokada
-  aplikacji przez Windows Hello, tryb ukrywający Twój adres IP przed znajomymi.
+  aplikacji przez Windows Hello.
   Odebrane zdjęcia są przekodowywane w bezpiecznym kodzie, a z wysyłanych
   znika lokalizacja GPS i inne metadane. Gdy ktoś skopiuje Twoje klucze,
   Tachyon to wykryje i zablokuje znajomość, aż sparujecie się ponownie.
@@ -87,13 +89,14 @@ administrator rights, and keeps itself up to date. If Windows says "Windows
 protected your PC", click "More info", then "Run anyway" (the app doesn't have a
 paid publisher certificate yet).
 
-Highlights: transfers of any size with resume; your IP address always hidden
-from the other side (everything goes through a relay that can't read it);
+Highlights: transfers of any size with resume; your IP address hidden from the
+other side unless you let someone connect directly (by default everything goes
+through a relay that can't read it, and computers in the same network connect
+straight to each other);
 post-quantum end-to-end encryption (ML-KEM-1024 + X25519, SPAKE2, AES-256-GCM
 inside QUIC/TLS 1.3, with keys that move on every session and during long
 links); safety numbers to check a friend's device, an optional history
-password and an app lock with Windows Hello, a mode that hides your IP address
-from friends, received pictures re-encoded in memory-safe code and location
+password and an app lock with Windows Hello, received pictures re-encoded in memory-safe code and location
 data removed from pictures you send; tested by attacks in a closed lab and
 by independent reviewers, with every finding fixed; friends you can send to without a code (a friends home that shows who is active and who is in a call), with live
 availability, a status with your own words, the game they play or the music they listen to, and a profile picture; an end-to-end encrypted chat with friends (voice messages, pictures, reactions,
