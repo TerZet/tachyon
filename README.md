@@ -1,7 +1,7 @@
 # Tachyon
 
 **Szybkie, szyfrowane end-to-end przesyłanie plików między komputerami z Windows.**
-Bez limitu rozmiaru, bez kont, bez serwerów, które przechowują Twoje pliki.
+Bez limitu rozmiaru, bez rejestracji, bez serwerów, które przechowują Twoje pliki.
 
 ### [⬇ Pobierz najnowszą wersję](https://github.com/TerZet/tachyon/releases/latest)
 
@@ -15,8 +15,21 @@ jeszcze płatnego certyfikatu wydawcy. Kliknij „Więcej informacji”, a potem
 
 ## Co potrafi
 
-- Wysyła pliki i całe foldery **bezpośrednio** między komputerami, z pełną
-  prędkością łącza. Przerwany odbiór wznawia się od miejsca przerwania.
+- Wysyła pliki i całe foldery między komputerami. Przerwany odbiór wznawia się
+  od miejsca przerwania.
+- **Łączy komputery bezpośrednio**, z pełną szybkością łącza, a w tej samej sieci
+  nawet bez internetu po drodze. Sam wybierasz, kto może poznać Twój adres IP:
+  wszyscy znajomi, wybrane osoby albo nikt (wtedy dane idą przez serwer
+  pośredniczący, dużo wolniej, a on nie odczyta treści). Obcy z prośbą o znajomość nie poznają go nigdy.
+- **Konto z Tachyon ID** (np. `TerZet#7K3M9-QX2AB`), którego nikt nie powtórzy,
+  bez hasła, numeru telefonu i serwera z kontami. Znajomych dodajesz po ID, a to
+  samo konto i te same rozmowy masz na kilku komputerach.
+- **Serwery z kanałami** (do 100 osób): kanały tekstowe i głosowe (do 25 osób),
+  role, moderatorzy, zaproszenia, pliki, wątki, ankiety i wydarzenia. Serwer stoi
+  na Twoim komputerze, na innym zawsze włączonym albo na Twoim darmowym koncie
+  Cloudflare i przechowuje tylko zaszyfrowane dane, do których nie ma kluczy.
+- **Wiadomości do znajomych offline**: czekają zaszyfrowane w skrzynce, którą
+  prowadzisz Ty albo ktoś ze znajomych, i dochodzą, gdy włączą komputer.
 - **Rój**: gdy wysyłasz pliki kilku osobom, każda, która ma już fragment,
   przekazuje go dalej, więc prędkości się sumują. Każdy kawałek jest
   sprawdzany sumą BLAKE3, zanim trafi na dysk.
@@ -24,14 +37,14 @@ jeszcze płatnego certyfikatu wydawcy. Kliknij „Więcej informacji”, a potem
   SPAKE2, AES-256-GCM, wewnątrz QUIC/TLS 1.3. Klucze z każdym znajomym
   zmieniają się same, numery bezpieczeństwa pozwalają sprawdzić, że nikt nie
   stoi pośrodku, a klucze można zamknąć w układzie TPM komputera.
-- **Znajomi**: raz parujecie komputery, potem wysyłacie sobie pliki bez kodu.
+- **Znajomi**: raz się dodajecie, potem wysyłacie sobie pliki bez kodu.
   Widać, kto jest dostępny, jego status (Dostępny, Zaraz wracam, Nie
   przeszkadzać) z własnym opisem, w co gra i czego słucha, oraz zdjęcie
   profilowe.
 - **Czat ze znajomymi**, szyfrowany end-to-end: wiadomości głosowe, zdjęcia, reakcje, potwierdzenia
   przeczytania, znikające wiadomości. Gdy Tachyon jest w tle, o nowej wiadomości
   mówi delikatny dźwięk i okienko w prawym dolnym rogu ekranu.
-- **Grupy**: czat w kilka osób (do 16) i rozmowy głosowe (do 8) bez serwera, z odpowiedziami, zdjęciami,
+- **Grupy**: czat w kilka osób (do 16) i rozmowy (do 8) z ekranem i kamerą, bez serwera, z odpowiedziami, zdjęciami,
   wiadomościami głosowymi i reakcjami. Członkowie nie muszą być nawzajem
   znajomymi, wiadomości można edytować i usuwać, a pliki wysłać całej grupie
   naraz. Każda wiadomość jest podpisana i szyfrowana end-to-end.
@@ -74,7 +87,7 @@ w opisie wydania jest jego suma SHA-256.
 # Tachyon (English)
 
 **Fast, end-to-end encrypted file transfer between Windows computers.**
-No size limits, no accounts, no servers storing your files.
+No size limits, no sign-up, no servers storing your files.
 
 ### [⬇ Download the latest version](https://github.com/TerZet/tachyon/releases/latest)
 
@@ -83,8 +96,14 @@ administrator rights, and keeps itself up to date. If Windows says "Windows
 protected your PC", click "More info", then "Run anyway" (the app doesn't have a
 paid publisher certificate yet).
 
-Highlights: direct transfers at your connection's full speed with resume,
-and a swarm mode where everyone who already has a piece passes it on;
+Highlights: transfers of any size with resume; direct connections at full speed,
+and your choice of who can learn your IP address: all friends, people you pick or
+nobody (then everything goes through a relay, much slower); strangers never do; a Tachyon ID nobody else can have, with
+no password or phone number, and the same conversations on all your computers;
+servers with text and voice channels for up to 100 people, run on your computer,
+on one that is always on or in your own free Cloudflare account, holding only
+ciphertext; messages for friends who are offline, waiting sealed in a mailbox;
+a swarm mode where everyone who already has a piece passes it on;
 post-quantum end-to-end encryption (ML-KEM-1024 + X25519, SPAKE2, AES-256-GCM
 inside QUIC/TLS 1.3) with keys that rotate, safety numbers and optional
 TPM-bound keys; friends you can send to without a code, with live
