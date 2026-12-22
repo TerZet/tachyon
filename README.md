@@ -15,8 +15,10 @@ jeszcze płatnego certyfikatu wydawcy. Kliknij „Więcej informacji”, a potem
 
 ## Co potrafi
 
-- Wysyła pliki i całe foldery **bezpośrednio** między komputerami, z pełną
-  prędkością łącza. Przerwany odbiór wznawia się od miejsca przerwania.
+- Wysyła pliki i całe foldery z komputera na komputer, bez limitu rozmiaru.
+  Przerwany odbiór wznawia się od miejsca przerwania.
+- **Ukrywa Twój adres IP**: wszystko idzie przez serwer pośredniczący, który nie
+  odczyta treści, więc ani znajomy, ani obcy nie zobaczy Twojego adresu.
 - **Szyfrowanie end-to-end odporne na komputery kwantowe**: ML-KEM-1024 + X25519,
   SPAKE2, AES-256-GCM, wewnątrz QUIC/TLS 1.3. Klucze zmieniają się przy każdym
   połączeniu i w trakcie długich połączeń, więc wykradziony klucz szybko
@@ -48,8 +50,7 @@ jeszcze płatnego certyfikatu wydawcy. Kliknij „Więcej informacji”, a potem
   także redukcja szumów AI (RNNoise na Twoim komputerze: wentylator, klimatyzacja, klawiatura),
   obraz z kamery w jakości do 1080p, dzwonek i odbieranie z okienka, gdy
   Tachyon jest w zasobniku. Skróty do wyciszania i mówienie z wciśniętym
-  klawiszem działają w całym Windows, także w grze. W rozmowie widać, czy
-  połączenie jest bezpośrednie, czy idzie przez serwer pośredniczący.
+  klawiszem działają w całym Windows, także w grze.
 - **Udostępnianie ekranu w rozmowie**, do 4K i 60 klatek na sekundę, z dźwiękiem
   z komputera: cały ekran albo jedno okno. Obraz koduje karta graficzna, a gdy
   łącze nie nadąża, Tachyon zmniejsza rozdzielczość, żeby ruch pozostał płynny.
@@ -86,7 +87,8 @@ administrator rights, and keeps itself up to date. If Windows says "Windows
 protected your PC", click "More info", then "Run anyway" (the app doesn't have a
 paid publisher certificate yet).
 
-Highlights: direct transfers at your connection's full speed with resume;
+Highlights: transfers of any size with resume; your IP address always hidden
+from the other side (everything goes through a relay that can't read it);
 post-quantum end-to-end encryption (ML-KEM-1024 + X25519, SPAKE2, AES-256-GCM
 inside QUIC/TLS 1.3, with keys that move on every session and during long
 links); safety numbers to check a friend's device, an optional history
@@ -99,8 +101,7 @@ read receipts, disappearing messages) and group chats of up to 16 people
 and group voice calls of up to 8 (members need not be paired with each other: messages travel through other members, signed with Ed25519 + post-quantum ML-DSA-65), with no server in between, with a gentle sound and a popup in the
 corner of the screen when Tachyon is in the background; end-to-end encrypted
 voice calls with echo and noise suppression (also AI noise suppression, RNNoise, on your computer), your camera (up to 1080p),
-shortcuts and push to talk that work in games,
-showing whether they run directly or through a relay;
+shortcuts and push to talk that work in games;
 screen sharing in calls up to 4K at 60 fps with the computer's sound, encoded
 by the graphics card, lowering the resolution when the connection can't keep up
 so motion stays smooth; remote control of a friend's shared screen with
